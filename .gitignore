@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Reports made by the tool. These can contain real IP addresses, so they stay off GitHub.
+*.csv
+
+# Real logs. Only the made-up sample log belongs in this repo.
+*.log
+!sample_logs/auth.log

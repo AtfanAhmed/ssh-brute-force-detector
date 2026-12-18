@@ -1,0 +1,77 @@
+Dec 18 00:00:01 lab-ubuntu sshd[812]: Server listening on 0.0.0.0 port 22.
+Dec 18 00:00:01 lab-ubuntu sshd[812]: Server listening on :: port 22.
+Dec 18 00:17:01 lab-ubuntu CRON[1021]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 18 00:17:01 lab-ubuntu CRON[1021]: pam_unix(cron:session): session closed for user root
+Dec 18 01:12:40 lab-ubuntu sshd[1188]: Accepted publickey for labuser from 192.168.56.10 port 50022 ssh2: ED25519 SHA256:Vq3kT8sJbYpZ1mXwR2nLcD5fH7gA9eU0oI4tQ6yB8zM
+Dec 18 01:12:40 lab-ubuntu sshd[1188]: pam_unix(sshd:session): session opened for user labuser(uid=1000) by (uid=0)
+Dec 18 01:12:40 lab-ubuntu systemd-logind[640]: New session 3 of user labuser.
+Dec 18 01:40:12 lab-ubuntu sshd[1188]: Received disconnect from 192.168.56.10 port 50022:11: disconnected by user
+Dec 18 01:40:12 lab-ubuntu sshd[1188]: Disconnected from user labuser 192.168.56.10 port 50022
+Dec 18 01:40:12 lab-ubuntu sshd[1188]: pam_unix(sshd:session): session closed for user labuser
+Dec 18 02:14:01 lab-ubuntu sshd[2211]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=203.0.113.45  user=root
+Dec 18 02:14:03 lab-ubuntu sshd[2211]: Failed password for root from 203.0.113.45 port 51234 ssh2
+Dec 18 02:14:15 lab-ubuntu sshd[2211]: message repeated 5 times: [ Failed password for root from 203.0.113.45 port 51234 ssh2]
+Dec 18 02:14:16 lab-ubuntu sshd[2211]: error: maximum authentication attempts exceeded for root from 203.0.113.45 port 51234 ssh2 [preauth]
+Dec 18 02:14:16 lab-ubuntu sshd[2211]: Disconnecting authenticating user root 203.0.113.45 port 51234: Too many authentication failures [preauth]
+Dec 18 02:14:18 lab-ubuntu sshd[2215]: Invalid user admin from 203.0.113.45 port 51302
+Dec 18 02:14:20 lab-ubuntu sshd[2215]: Failed password for invalid user admin from 203.0.113.45 port 51302 ssh2
+Dec 18 02:14:21 lab-ubuntu sshd[2215]: Connection closed by invalid user admin 203.0.113.45 port 51302 [preauth]
+Dec 18 02:14:23 lab-ubuntu sshd[2219]: Invalid user ubuntu from 203.0.113.45 port 51340
+Dec 18 02:14:25 lab-ubuntu sshd[2219]: Failed password for invalid user ubuntu from 203.0.113.45 port 51340 ssh2
+Dec 18 02:14:26 lab-ubuntu sshd[2219]: Connection closed by invalid user ubuntu 203.0.113.45 port 51340 [preauth]
+Dec 18 02:14:28 lab-ubuntu sshd[2223]: Invalid user test from 203.0.113.45 port 51377
+Dec 18 02:14:30 lab-ubuntu sshd[2223]: Failed password for invalid user test from 203.0.113.45 port 51377 ssh2
+Dec 18 02:14:31 lab-ubuntu sshd[2223]: Connection closed by invalid user test 203.0.113.45 port 51377 [preauth]
+Dec 18 02:14:33 lab-ubuntu sshd[2227]: Invalid user oracle from 203.0.113.45 port 51415
+Dec 18 02:14:35 lab-ubuntu sshd[2227]: Failed password for invalid user oracle from 203.0.113.45 port 51415 ssh2
+Dec 18 02:14:36 lab-ubuntu sshd[2227]: Connection closed by invalid user oracle 203.0.113.45 port 51415 [preauth]
+Dec 18 02:14:38 lab-ubuntu sshd[2231]: Invalid user pi from 203.0.113.45 port 51452
+Dec 18 02:14:40 lab-ubuntu sshd[2231]: Failed password for invalid user pi from 203.0.113.45 port 51452 ssh2
+Dec 18 02:14:41 lab-ubuntu sshd[2231]: Connection closed by invalid user pi 203.0.113.45 port 51452 [preauth]
+Dec 18 02:14:43 lab-ubuntu sshd[2235]: Invalid user postgres from 203.0.113.45 port 51490
+Dec 18 02:14:45 lab-ubuntu sshd[2235]: Failed password for invalid user postgres from 203.0.113.45 port 51490 ssh2
+Dec 18 02:14:46 lab-ubuntu sshd[2235]: Connection closed by invalid user postgres 203.0.113.45 port 51490 [preauth]
+Dec 18 02:14:48 lab-ubuntu sshd[2239]: Invalid user guest from 203.0.113.45 port 51527
+Dec 18 02:14:50 lab-ubuntu sshd[2239]: Failed password for invalid user guest from 203.0.113.45 port 51527 ssh2
+Dec 18 02:14:51 lab-ubuntu sshd[2239]: Connection closed by invalid user guest 203.0.113.45 port 51527 [preauth]
+Dec 18 02:14:53 lab-ubuntu sshd[2243]: Invalid user ftpuser from 203.0.113.45 port 51563
+Dec 18 02:14:55 lab-ubuntu sshd[2243]: Failed password for invalid user ftpuser from 203.0.113.45 port 51563 ssh2
+Dec 18 02:14:56 lab-ubuntu sshd[2243]: Connection closed by invalid user ftpuser 203.0.113.45 port 51563 [preauth]
+Dec 18 03:01:08 lab-ubuntu sshd[2610]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=198.51.100.23  user=admin
+Dec 18 03:01:10 lab-ubuntu sshd[2610]: Failed password for admin from 198.51.100.23 port 40112 ssh2
+Dec 18 03:01:24 lab-ubuntu sshd[2610]: message repeated 5 times: [ Failed password for admin from 198.51.100.23 port 40112 ssh2]
+Dec 18 03:01:25 lab-ubuntu sshd[2610]: error: maximum authentication attempts exceeded for admin from 198.51.100.23 port 40112 ssh2 [preauth]
+Dec 18 03:01:25 lab-ubuntu sshd[2610]: Disconnecting authenticating user admin 198.51.100.23 port 40112: Too many authentication failures [preauth]
+Dec 18 03:02:40 lab-ubuntu sshd[2655]: Failed password for admin from 198.51.100.23 port 40188 ssh2
+Dec 18 03:02:44 lab-ubuntu sshd[2655]: Accepted password for admin from 198.51.100.23 port 40188 ssh2
+Dec 18 03:02:44 lab-ubuntu sshd[2655]: pam_unix(sshd:session): session opened for user admin(uid=1001) by (uid=0)
+Dec 18 03:02:44 lab-ubuntu systemd-logind[640]: New session 7 of user admin.
+Dec 18 03:03:10 lab-ubuntu sudo:    admin : TTY=pts/1 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Dec 18 03:03:10 lab-ubuntu sudo: pam_unix(sudo:session): session opened for user root(uid=0) by admin(uid=1001)
+Dec 18 03:03:10 lab-ubuntu sudo: pam_unix(sudo:session): session closed for user root
+Dec 18 03:05:51 lab-ubuntu sshd[2655]: Received disconnect from 198.51.100.23 port 40188:11: disconnected by user
+Dec 18 03:05:51 lab-ubuntu sshd[2655]: Disconnected from user admin 198.51.100.23 port 40188
+Dec 18 08:45:02 lab-ubuntu sshd[3105]: Failed password for root from 192.0.2.77 port 61001 ssh2
+Dec 18 08:45:09 lab-ubuntu sshd[3105]: message repeated 2 times: [ Failed password for root from 192.0.2.77 port 61001 ssh2]
+Dec 18 08:45:10 lab-ubuntu sshd[3105]: Connection closed by authenticating user root 192.0.2.77 port 61001 [preauth]
+Dec 18 09:00:05 lab-ubuntu sshd[3310]: Failed password for labuser from 192.168.56.10 port 50310 ssh2
+Dec 18 09:00:11 lab-ubuntu sshd[3310]: Accepted password for labuser from 192.168.56.10 port 50310 ssh2
+Dec 18 09:00:11 lab-ubuntu sshd[3310]: pam_unix(sshd:session): session opened for user labuser(uid=1000) by (uid=0)
+Dec 18 09:00:11 lab-ubuntu systemd-logind[640]: New session 9 of user labuser.
+Dec 18 10:30:44 lab-ubuntu sudo:  labuser : TTY=pts/0 ; PWD=/home/labuser ; USER=root ; COMMAND=/usr/bin/apt update
+Dec 18 10:30:44 lab-ubuntu sudo: pam_unix(sudo:session): session opened for user root(uid=0) by labuser(uid=1000)
+Dec 18 10:30:52 lab-ubuntu sudo: pam_unix(sudo:session): session closed for user root
+Dec 18 11:20:02 lab-ubuntu sshd[4012]: Invalid user git from 192.0.2.150 port 33010
+Dec 18 11:20:04 lab-ubuntu sshd[4012]: Failed password for invalid user git from 192.0.2.150 port 33010 ssh2
+Dec 18 11:20:12 lab-ubuntu sshd[4012]: message repeated 2 times: [ Failed password for invalid user git from 192.0.2.150 port 33010 ssh2]
+Dec 18 11:20:13 lab-ubuntu sshd[4012]: Connection closed by invalid user git 192.0.2.150 port 33010 [preauth]
+Dec 18 11:20:40 lab-ubuntu sshd[4040]: Invalid user deploy from 192.0.2.150 port 33102
+Dec 18 11:20:42 lab-ubuntu sshd[4040]: Failed password for invalid user deploy from 192.0.2.150 port 33102 ssh2
+Dec 18 11:20:50 lab-ubuntu sshd[4040]: message repeated 2 times: [ Failed password for invalid user deploy from 192.0.2.150 port 33102 ssh2]
+Dec 18 11:20:51 lab-ubuntu sshd[4040]: Connection closed by invalid user deploy 192.0.2.150 port 33102 [preauth]
+Dec 18 11:21:18 lab-ubuntu sshd[4071]: Invalid user jenkins from 192.0.2.150 port 33190
+Dec 18 11:21:20 lab-ubuntu sshd[4071]: Failed password for invalid user jenkins from 192.0.2.150 port 33190 ssh2
+Dec 18 11:21:28 lab-ubuntu sshd[4071]: message repeated 2 times: [ Failed password for invalid user jenkins from 192.0.2.150 port 33190 ssh2]
+Dec 18 11:21:29 lab-ubuntu sshd[4071]: Connection closed by invalid user jenkins 192.0.2.150 port 33190 [preauth]
+Dec 18 12:17:01 lab-ubuntu CRON[4420]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 18 12:17:01 lab-ubuntu CRON[4420]: pam_unix(cron:session): session closed for user root
