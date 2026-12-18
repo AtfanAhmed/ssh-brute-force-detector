@@ -1,5 +1,6 @@
 # SSH Brute-Force Detector
 _This was built during the term as a course project and uploaded to GitHub at the end of the term, so the history here starts with a single upload._
+
 A Python command-line tool that reads a Linux SSH log and finds **brute-force attacks**: IP addresses guessing password after password to get into a server. It also catches the most dangerous case, when an attacker **fails many times and then gets in**.
 
 No installs needed. It uses only Python's standard library.
